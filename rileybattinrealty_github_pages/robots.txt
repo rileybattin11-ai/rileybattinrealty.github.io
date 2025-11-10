@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rileybattinrealty.com/sitemap.xml
